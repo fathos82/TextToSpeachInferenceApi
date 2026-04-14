@@ -1,10 +1,8 @@
 # utils.py
 
-import gc
 
 import psutil
 import torch
-from models import Model
 
 
 def free_vram_mb() -> int:

@@ -1,0 +1,116 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# =========================
+# FastAPI / Uvicorn
+# =========================
+*.log
+logs/
+uvicorn.log
+
+# =========================
+# Configurações sensíveis
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Modelos de IA / ML
+# =========================
+# Modelos grandes
+models/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.joblib
+*.pkl
+
+# Cache de frameworks
+.cache/
+huggingface/
+transformers_cache/
+
+# =========================
+# Dados
+# =========================
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+
+# =========================
+# Arquivos de texto gerados
+# =========================
+outputs/
+generated_texts/
+*.txt
+
+# =========================
+# Text-to-Speech (TTS)
+# =========================
+audio/
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# =========================
+# Jupyter / notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Testes / cobertura
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Build / distribuição
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Docker (opcional)
+# =========================
+*.pid
+*.seed
+
+# =========================
+# Outros
+# =========================
+*.bak
+*.tmp
